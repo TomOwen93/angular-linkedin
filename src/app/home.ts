@@ -4,5 +4,6 @@ import { Component } from '@angular/core';
   selector: 'home',
   styleUrl: './app.component.css',
   template: ` <p>Home</p> `,
+  standalone: false,
 })
 export class Home {}

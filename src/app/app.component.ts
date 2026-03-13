@@ -3,8 +3,8 @@ import { RouterLink, RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-root',
-  standalone: true,
   styleUrl: './app.component.css',
+  standalone: true,
   template: `
     <nav>
       <a routerLink="/">Home</a>
